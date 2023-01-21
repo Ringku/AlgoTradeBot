@@ -1,0 +1,2 @@
+key = '24a80d1a-519c-4161-9ff3-93ba7a239c80'
+secret = '3zZjrX3LkNDNqlzGkB2Jvz_fWgO3w9QO7VvRPecLIrk1ZGVjMjE2OC01YTBjLTRmZmYtOThmYy0xMjc1MjkxZmJkNzI'
