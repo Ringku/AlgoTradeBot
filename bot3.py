@@ -57,8 +57,7 @@ def bot():
     print(f'inpos {in_pos}, curr_size {curr_size}, bid {bid}, ask {ask}, sma20_15m {sma20_15m}, last close {last_close}')
 
     # if bid > close[-1] - take a long and (if bid > sma20_15) aka if sig == BUY
-    # if (bid > last_close) and (bid > sma20_15m):
-    if (bid > 0.077624) and (bid > 0.077624):   # 0.087624
+    if (bid > last_close) and (bid > sma20_15m):
         print('make a buy to open order...')
         phemex.cancel_all_orders(symbol)
         askbid = n.ask_bid(symbol)
